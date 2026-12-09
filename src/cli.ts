@@ -23,7 +23,8 @@ const config: Config = {
       'https://vicmap-data.maps.arcgis.com/home/item.html?id=9642c88db1284027b41a91b0abd72dfe',
     license_waiver_url:
       'https://osm.wiki/Contributors#Victorian_Government_data',
-    // image: 'https://upload.wikimedia.org/wikipedia/commons/9/9c/Dawn_on_the_great_alpine_road.jpg',
+    image_url:
+      'https://upload.wikimedia.org/wikipedia/commons/9/9c/Dawn_on_the_great_alpine_road.jpg',
   },
   source_data: {
     type: 'file',

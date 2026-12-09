@@ -1,5 +1,3 @@
-import { promises as fs } from 'node:fs';
-import { dirname } from 'node:path';
 import { arcgisFeatureServerDownloader } from '@osm-conflation-engine/cli';
 import { rawFile } from './const.js';
 
@@ -79,7 +77,6 @@ export interface VicRoad {
   Shape__Length: number;
 }
 
-await fs.mkdir(dirname(rawFile), { recursive: true });
 await arcgisFeatureServerDownloader(
   'https://services-ap1.arcgis.com/P744lA0wf4LlBZ84/ArcGIS/rest/services/Vicmap_Transport/FeatureServer/1',
   rawFile,
